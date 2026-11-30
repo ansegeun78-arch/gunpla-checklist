@@ -1,9 +1,9 @@
 {
   "type": "gunpla_unified_backup_v1",
-  "updatedAt": "2026-11-27T02:31:44.233Z",
+  "updatedAt": "2026-11-30T05:41:56.138Z",
   "mg": {
     "version": 8,
-    "updatedAt": "2026-11-27T02:31:44.233Z",
+    "updatedAt": "2026-11-30T05:41:56.138Z",
     "state": {
       "R001": {
         "status": "pass",
@@ -81,8 +81,8 @@
         "note": "1998 / 3,000엔"
       },
       "R016": {
-        "status": "wish",
-        "build": "-",
+        "status": "own",
+        "build": "미조립",
         "note": "1998 / 4,200엔"
       },
       "R017": {
@@ -931,7 +931,7 @@
         "note": "2015 / 5,000엔"
       },
       "R186": {
-        "status": "wish",
+        "status": "own",
         "build": "미조립",
         "note": "2015 / 4,500엔"
       },
@@ -1152,7 +1152,7 @@
   },
   "pb": {
     "version": 8,
-    "updatedAt": "2026-11-27T02:31:44.233Z",
+    "updatedAt": "2026-11-30T05:41:56.138Z",
     "state": {
       "CG001": {
         "status": "wish",
@@ -1865,7 +1865,7 @@
         "note": "2013 / 3,800엔"
       },
       "CG143": {
-        "status": "wish",
+        "status": "own",
         "build": "미조립",
         "note": "2015 / 4,500엔"
       },
@@ -2504,7 +2504,7 @@
   },
   "extra": {
     "version": 8,
-    "updatedAt": "2026-11-27T02:31:44.233Z",
+    "updatedAt": "2026-11-30T05:41:56.138Z",
     "state": {
       "PG001": {
         "status": "own",
@@ -2852,8 +2852,8 @@
         "note": "2025 / 5,500엔"
       },
       "HIRM001": {
-        "status": "own",
-        "build": "미조립",
+        "status": "wish",
+        "build": "-",
         "note": "2016 / 16,000엔"
       },
       "HIRM002": {
@@ -2872,8 +2872,8 @@
         "note": "2018 / 13,000엔"
       },
       "HIRM005": {
-        "status": "own",
-        "build": "미조립",
+        "status": "wish",
+        "build": "-",
         "note": "2019 / 16,000엔"
       },
       "HIRM006": {
