@@ -1,9 +1,9 @@
 {
   "type": "gunpla_unified_backup_v1",
-  "updatedAt": "2026-12-09T08:16:37.125Z",
+  "updatedAt": "2026-12-09T08:19:18.127Z",
   "mg": {
     "version": 8,
-    "updatedAt": "2026-12-09T08:16:37.125Z",
+    "updatedAt": "2026-12-09T08:19:18.127Z",
     "state": {
       "R001": {
         "status": "pass",
@@ -1152,7 +1152,7 @@
   },
   "pb": {
     "version": 8,
-    "updatedAt": "2026-12-09T08:16:37.125Z",
+    "updatedAt": "2026-12-09T08:19:18.127Z",
     "state": {
       "CG001": {
         "status": "wish",
@@ -2504,7 +2504,7 @@
   },
   "extra": {
     "version": 8,
-    "updatedAt": "2026-12-09T08:16:37.125Z",
+    "updatedAt": "2026-12-09T08:19:18.127Z",
     "state": {
       "PG001": {
         "status": "own",
@@ -2885,8 +2885,25 @@
         "status": "own",
         "build": "조립",
         "note": "2022 / 16,000엔"
+      },
+      "CUSTOM_1796804345118": {
+        "status": "own",
+        "build": "미조립",
+        "note": "2026 / 4,700엔"
       }
     },
-    "customKits": []
+    "customKits": [
+      {
+        "code": "CUSTOM_1796804345118",
+        "name": "휘케바인 Mk-II 트롬베",
+        "series": "슈퍼로봇대전",
+        "group": "슈퍼로봇대전 : 프리미엄 반다이",
+        "folder": "images/pbsrw",
+        "targetTab": "etc",
+        "date": "",
+        "defaultMemo": "2026 / 4,700엔",
+        "isCustom": true
+      }
+    ]
   }
 }
