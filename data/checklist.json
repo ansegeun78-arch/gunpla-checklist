@@ -1,9 +1,9 @@
 {
   "type": "gunpla_unified_backup_v1",
-  "updatedAt": "2026-12-17T10:25:29.060Z",
+  "updatedAt": "2026-12-17T10:27:11.870Z",
   "mg": {
     "version": 8,
-    "updatedAt": "2026-12-17T10:25:29.064Z",
+    "updatedAt": "2026-12-17T10:27:11.870Z",
     "state": {
       "R001": {
         "status": "pass",
@@ -1152,7 +1152,7 @@
   },
   "pb": {
     "version": 8,
-    "updatedAt": "2026-12-17T10:25:29.064Z",
+    "updatedAt": "2026-12-17T10:27:11.870Z",
     "state": {
       "CG001": {
         "status": "own",
@@ -1925,8 +1925,8 @@
         "note": "2022 / 6,800엔"
       },
       "CG155": {
-        "status": "wish",
-        "build": "-",
+        "status": "own",
+        "build": "미조립",
         "note": "2024 / 6,500엔"
       },
       "CG156": {
@@ -2504,7 +2504,7 @@
   },
   "extra": {
     "version": 8,
-    "updatedAt": "2026-12-17T10:25:29.065Z",
+    "updatedAt": "2026-12-17T10:27:11.871Z",
     "state": {
       "PG001": {
         "status": "own",
